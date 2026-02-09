@@ -145,13 +145,13 @@ main {
 }
 
 .information .title .name {
-    font-size: 2.625rem;
+    font-size: 3.25rem;
     font-weight: bold;
     vertical-align: top;
 }
 
 .information .title .major {
-    font-size: 1rem;
+    font-size: 1.5rem;
     font-weight: bold;
     color: #A7D84B;
     border-left: 3px solid #000;
