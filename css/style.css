@@ -169,9 +169,11 @@ main {
 
 .contact-information .contact i {
     margin-right: 10px;
+    color: #A7D84B;
 }
 
 .contact-information .contact span {
     font-weight: 500;
     font-style: normal;
+    color: #fff;
 }
